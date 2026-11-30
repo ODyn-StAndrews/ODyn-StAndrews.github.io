@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-11-23T12:28:07.488472Z",
-  "count": 12,
+  "generated_at": "2026-11-30T13:30:37.456518Z",
+  "count": 10,
   "items": [
+    {
+      "title": "Water Mass Transformation Budgets in Finite\u2010Volume Generalized Vertical Coordinate Ocean Models",
+      "authors": "Henri F. Drake, Shanice Bailey, Raphael Dussin, Stephen M. Griffies, John Krasting, Graeme MacGilchrist, Geoffrey Stanley, Jan\u2010Erik Tesdal, Jan D. Zika",
+      "authors_list": [
+        "Henri F. Drake",
+        "Shanice Bailey",
+        "Raphael Dussin",
+        "Stephen M. Griffies",
+        "John Krasting",
+        "Graeme MacGilchrist",
+        "Geoffrey Stanley",
+        "Jan\u2010Erik Tesdal",
+        "Jan D. Zika"
+      ],
+      "venue": "Journal of Advances in Modeling Earth Systems",
+      "year": 2025,
+      "doi": "10.1029/2024ms004383",
+      "url": "https://doi.org/10.1029/2024ms004383",
+      "type": "journal-article"
+    },
+    {
+      "title": "The GFDL\u2010CM4X Climate Model Hierarchy, Part I: Model Description and Thermal Properties",
+      "authors": "Stephen M. Griffies, Alistair Adcroft, Rebecca L. Beadling, Mitchell Bushuk, Chiung\u2010Yin Chang, Henri F. Drake, Raphael Dussin, Robert W. Hallberg, William J. Hurlin, Hemant Khatri, John P. Krasting, Matthew Lobo, Graeme A. MacGilchrist, Brandon G. Reichl, Aakash Sane, Olga Sergienko, Maike Sonnewald, Jacob M. Steinberg, Jan\u2010Erik Tesdal, Matthew Thomas, Katherine E. Turner, Marshall L. Ward, Michael Winton, Niki Zadeh, Laure Zanna, Rong Zhang, Wenda Zhang, Ming Zhao",
+      "authors_list": [
+        "Stephen M. Griffies",
+        "Alistair Adcroft",
+        "Rebecca L. Beadling",
+        "Mitchell Bushuk",
+        "Chiung\u2010Yin Chang",
+        "Henri F. Drake",
+        "Raphael Dussin",
+        "Robert W. Hallberg",
+        "William J. Hurlin",
+        "Hemant Khatri",
+        "John P. Krasting",
+        "Matthew Lobo",
+        "Graeme A. MacGilchrist",
+        "Brandon G. Reichl",
+        "Aakash Sane",
+        "Olga Sergienko",
+        "Maike Sonnewald",
+        "Jacob M. Steinberg",
+        "Jan\u2010Erik Tesdal",
+        "Matthew Thomas",
+        "Katherine E. Turner",
+        "Marshall L. Ward",
+        "Michael Winton",
+        "Niki Zadeh",
+        "Laure Zanna",
+        "Rong Zhang",
+        "Wenda Zhang",
+        "Ming Zhao"
+      ],
+      "venue": "Journal of Advances in Modeling Earth Systems",
+      "year": 2025,
+      "doi": "10.1029/2024ms004861",
+      "url": "https://doi.org/10.1029/2024ms004861",
+      "type": "journal-article"
+    },
+    {
+      "title": "Southern Ocean CO2 outgassing and nutrient load reduced by a well-ventilated glacial North Pacific",
+      "authors": "Madison G. Shankle, Graeme A. MacGilchrist, William R. Gray, Casimir de Lavergne, Laurie C. Menviel, Andrea Burke, James W. B. Rae",
+      "authors_list": [
+        "Madison G. Shankle",
+        "Graeme A. MacGilchrist",
+        "William R. Gray",
+        "Casimir de Lavergne",
+        "Laurie C. Menviel",
+        "Andrea Burke",
+        "James W. B. Rae"
+      ],
+      "venue": "Nature Communications",
+      "year": 2025,
+      "doi": "10.1038/s41467-025-63774-8",
+      "url": "https://doi.org/10.1038/s41467-025-63774-8",
+      "type": "journal-article"
+    },
     {
       "title": "Quantifying hydrothermal ammonium mobilization from sediment and implications for the marine biosphere: a case study from the Guaymas Basin, Gulf of California",
       "authors": "Nathan Rochelle-Bates, Annabel Long, Graeme A. MacGilchrist, Andreas Teske, Eva E. St\u00fceken",
@@ -16,21 +93,6 @@
       "year": 2025,
       "doi": "10.3389/fmicb.2025.1523696",
       "url": "https://doi.org/10.3389/fmicb.2025.1523696",
-      "type": "journal-article"
-    },
-    {
-      "title": "Spatial and Temporal Patterns of Southern Ocean Ventilation",
-      "authors": "Andrew F. Styles, Graeme A. MacGilchrist, Michael J. Bell, David P. Marshall",
-      "authors_list": [
-        "Andrew F. Styles",
-        "Graeme A. MacGilchrist",
-        "Michael J. Bell",
-        "David P. Marshall"
-      ],
-      "venue": "Geophysical Research Letters",
-      "year": 2024,
-      "doi": "10.1029/2023gl106716",
-      "url": "https://doi.org/10.1029/2023gl106716",
       "type": "journal-article"
     },
     {
@@ -52,59 +114,6 @@
       "year": 2024,
       "doi": "10.1038/s43247-024-01207-y",
       "url": "https://doi.org/10.1038/s43247-024-01207-y",
-      "type": "journal-article"
-    },
-    {
-      "title": "Revisiting Interior Water Mass Responses to Surface Forcing Changes and the Subsequent Effects on Overturning in the Southern Ocean",
-      "authors": "Jan\u2010Erik Tesdal, Graeme A. MacGilchrist, Rebecca L. Beadling, Stephen M. Griffies, John P. Krasting, Paul J. Durack",
-      "authors_list": [
-        "Jan\u2010Erik Tesdal",
-        "Graeme A. MacGilchrist",
-        "Rebecca L. Beadling",
-        "Stephen M. Griffies",
-        "John P. Krasting",
-        "Paul J. Durack"
-      ],
-      "venue": "Journal of Geophysical Research: Oceans",
-      "year": 2023,
-      "doi": "10.1029/2022jc019105",
-      "url": "https://doi.org/10.1029/2022jc019105",
-      "type": "journal-article"
-    },
-    {
-      "title": "Freshwater Displacement Effect on the Weddell Gyre Carbon Budget",
-      "authors": "Benjamin A. Taylor, Graeme A. MacGilchrist, Matthew R. Mazloff, Lynne D. Talley",
-      "authors_list": [
-        "Benjamin A. Taylor",
-        "Graeme A. MacGilchrist",
-        "Matthew R. Mazloff",
-        "Lynne D. Talley"
-      ],
-      "venue": "Geophysical Research Letters",
-      "year": 2023,
-      "doi": "10.1029/2023gl103952",
-      "url": "https://doi.org/10.1029/2023gl103952",
-      "type": "journal-article"
-    },
-    {
-      "title": "Enhanced subglacial discharge from Antarctica during meltwater pulse 1A",
-      "authors": "Tao Li, Laura F. Robinson, Graeme A. MacGilchrist, Tianyu Chen, Joseph A. Stewart, Andrea Burke, Maoyu Wang, Gaojun Li, Jun Chen, James W. B. Rae",
-      "authors_list": [
-        "Tao Li",
-        "Laura F. Robinson",
-        "Graeme A. MacGilchrist",
-        "Tianyu Chen",
-        "Joseph A. Stewart",
-        "Andrea Burke",
-        "Maoyu Wang",
-        "Gaojun Li",
-        "Jun Chen",
-        "James W. B. Rae"
-      ],
-      "venue": "Nature Communications",
-      "year": 2023,
-      "doi": "10.1038/s41467-023-42974-0",
-      "url": "https://doi.org/10.1038/s41467-023-42974-0",
       "type": "journal-article"
     },
     {
@@ -143,26 +152,6 @@
       "type": "journal-article"
     },
     {
-      "title": "Reframing the carbon cycle of the subpolar Southern Ocean",
-      "authors": "Graeme A. MacGilchrist, Alberto C. Naveira Garabato, Peter J. Brown, Lo\u00efc Jullion, Sheldon Bacon, Dorothee C. E. Bakker, Mario Hoppema, Michael P. Meredith, Sinhu\u00e9 Torres-Vald\u00e9s",
-      "authors_list": [
-        "Graeme A. MacGilchrist",
-        "Alberto C. Naveira Garabato",
-        "Peter J. Brown",
-        "Lo\u00efc Jullion",
-        "Sheldon Bacon",
-        "Dorothee C. E. Bakker",
-        "Mario Hoppema",
-        "Michael P. Meredith",
-        "Sinhu\u00e9 Torres-Vald\u00e9s"
-      ],
-      "venue": "Science Advances",
-      "year": 2019,
-      "doi": "10.1126/sciadv.aav6410",
-      "url": "https://doi.org/10.1126/sciadv.aav6410",
-      "type": "journal-article"
-    },
-    {
       "title": "High-latitude ocean ventilation and its role in Earth's climate transitions",
       "authors": "Alberto C. Naveira Garabato, Graeme A.\u00a0 MacGilchrist, Peter J. Brown, D. Gwyn Evans, Andrew J. S. Meijers, Jan D. Zika",
       "authors_list": [
@@ -180,19 +169,20 @@
       "type": "journal-article"
     },
     {
-      "title": "Characterizing the chaotic nature of ocean ventilation",
-      "authors": "Graeme A. MacGilchrist, David P. Marshall, Helen L. Johnson, Camille Lique, Matthew Thomas",
+      "title": "The Arctic Ocean carbon sink",
+      "authors": "G.A. MacGilchrist, A.C. Naveira Garabato, T. Tsubouchi, S. Bacon, S. Torres-Vald\u00e9s, K. Azetsu-Scott",
       "authors_list": [
-        "Graeme A. MacGilchrist",
-        "David P. Marshall",
-        "Helen L. Johnson",
-        "Camille Lique",
-        "Matthew Thomas"
+        "G.A. MacGilchrist",
+        "A.C. Naveira Garabato",
+        "T. Tsubouchi",
+        "S. Bacon",
+        "S. Torres-Vald\u00e9s",
+        "K. Azetsu-Scott"
       ],
-      "venue": "Journal of Geophysical Research: Oceans",
-      "year": 2017,
-      "doi": "10.1002/2017jc012875",
-      "url": "https://doi.org/10.1002/2017jc012875",
+      "venue": "Deep Sea Research Part I: Oceanographic Research Papers",
+      "year": 2014,
+      "doi": "10.1016/j.dsr.2014.01.002",
+      "url": "https://doi.org/10.1016/j.dsr.2014.01.002",
       "type": "journal-article"
     },
     {
