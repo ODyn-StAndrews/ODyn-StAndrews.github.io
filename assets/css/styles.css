@@ -244,9 +244,18 @@ footer { text-align: center; padding: 24px; background: var(--bg-3); }
 /* Gallery */
 .gallery-thumbs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
 .gallery-thumbs a { position: relative; display: block; border-radius: 6px; overflow: hidden; aspect-ratio: 1 / 1; }
-.gallery-thumbs a[hidden] { display: none; }
 .gallery-thumbs img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 200ms ease; }
 @media (max-width: 900px) { .gallery-thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.gallery-home { max-width: 780px; gap: 8px; }
+.gallery-more { margin: 16px 0 0; }
+.gallery-more a, .gallery-page-intro a { color: #fff; text-decoration: underline; }
+/* Full gallery page */
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.gallery-grid figure { margin: 0; }
+.gallery-grid .gallery-item { display: block; border-radius: 6px; overflow: hidden; aspect-ratio: 4 / 3; }
+.gallery-grid .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 200ms ease; }
+.gallery-grid .gallery-item:hover img { transform: scale(1.03); }
+.gallery-grid figcaption { margin-top: 6px; font-size: 0.9rem; color: var(--muted); }
 .gallery-thumbs a:hover img { transform: scale(1.03); }
 .gallery-thumbs .thumb-caption { position: absolute; left: 0; right: 0; bottom: 0; padding: 4px 6px; font-size: 0.85rem; color: #fff; background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0)); opacity: 0; transition: opacity 200ms ease; }
 .gallery-thumbs a:hover .thumb-caption { opacity: 1; }

@@ -1,5 +1,5 @@
 # Homepage gallery. Put photos in assets/gallery/ and add an entry here.
-# Six photos are picked at random each time the page loads.
+# The homepage shows six at random on each visit; /gallery/ shows them all (newest first).
 # caption: shown on hover and when the photo is opened (can be left blank).
 # Keep photos to about 1600 px on the long side so the page loads quickly.
 items:

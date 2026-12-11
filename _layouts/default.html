@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ page.title | default: site.title }}</title>
-  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/styles.css?v={{ site.time | date: '%s' }}">
   <link rel="icon" href="/assets/img/people/placeholder.svg" type="image/svg+xml">
   <!-- Modern sans-serif font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -77,6 +77,6 @@
     <p>&copy; {{ "now" | date: "%Y" }} Ocean Dynamics @ St Andrews. All rights reserved. Website built in collaboration with GPT-5.</p>
   </footer>
 
-  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/main.js?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>

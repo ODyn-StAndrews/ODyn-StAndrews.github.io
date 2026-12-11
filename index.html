@@ -78,22 +78,22 @@ title: Ocean Dynamics @ St Andrews
 </section>
 {% endif %}
 
-{% assign photos = site.data.gallery.items | sample: site.data.gallery.items.size %}
-{% if photos.size > 0 %}
+{% assign all_photos = site.data.gallery.items %}
+{% if all_photos.size > 0 %}
 <section id="gallery">
   <h2>Gallery</h2>
   {% comment %}
-    All photos are in the page; six are shown at random on each visit
-    (assets/js/main.js). Hidden photos are not downloaded.
+    Six photos are built into the page; on each visit assets/js/main.js swaps
+    in a new random six from the full list in #gallery-data.
   {% endcomment %}
-  <div class="gallery-thumbs" data-show="6">
-    {% for img in photos %}
-      <a href="{{ img.file }}" class="gallery-item" data-caption="{{ img.caption | escape }}"{% if img.caption != "" %} title="{{ img.caption | escape }}"{% endif %}{% if forloop.index > 6 %} hidden{% endif %}>
-        <img src="{{ img.file }}" alt="{{ img.caption | default: 'Group photo' | escape }}" loading="lazy">
-        {% if img.caption != "" %}<span class="thumb-caption">{{ img.caption }}</span>{% endif %}
-      </a>
-    {% endfor %}
+  {% assign photos = all_photos | sample: 6 %}
+  <div class="gallery-thumbs gallery-home" data-show="6">
+    {% for img in photos %}{% include gallery_item.html img=img %}{% endfor %}
   </div>
+  <script type="application/json" id="gallery-data">{{ all_photos | jsonify }}</script>
+  {% if all_photos.size > 6 %}
+    <p class="gallery-more"><a href="/gallery/">See all {{ all_photos.size }} photos →</a></p>
+  {% endif %}
 </section>
 {% endif %}
 
