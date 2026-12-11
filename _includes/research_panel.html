@@ -1,12 +1,13 @@
 <div class="research-panel{% if include.reverse == 1 %} reverse{% endif %}">
   <img class="research-hero" src="{{ include.image | default: '/assets/img/research/placeholder1.svg' }}" alt="{{ include.title }}" loading="lazy">
   <div class="research-text">
-    <h3>{{ include.title }}</h3>
+    <h3>{% if include.url %}<a href="{{ include.url }}">{{ include.title }}</a>{% else %}{{ include.title }}{% endif %}</h3>
     {% if include.summary %}
       <p>{{ include.summary }}</p>
     {% else %}
       <p>{{ include.excerpt | strip }}</p>
     {% endif %}
+    {% if include.url %}<p><a href="{{ include.url }}">Read more →</a></p>{% endif %}
   </div>
   {% if include.images and include.images.size > 0 %}
   <div class="gallery-side">
