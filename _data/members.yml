@@ -110,9 +110,9 @@ current:
   bluesky: null
   substack: null
   linkedin: https://www.linkedin.com/in/andrew-chingos-396032203/
-- slug: rose-gallichan
-  name: Rose Gallichan
-  role: Undergraduate Researcher
+- slug: anusha-goswami
+  name: Anusha Goswami
+  role: Graduate Student
   start: null   # TODO: YYYY-MM joined the group
   end: null
   image: /assets/img/people/placeholder.svg
@@ -132,15 +132,29 @@ alumni:
   end: 2026-05
   image: /assets/img/people/caroline-gjelstrup.png
   orcid: 0000-0002-1590-2192
-  affiliation: University of St Andrews
+  affiliation: Harvard University
   order: 2
-  website: https://research-portal.st-andrews.ac.uk/en/persons/caroline-gjelstrup
+  website: null
   personal: null
   github: null
   substack: null
   bluesky: cgjelstrup
   scholar: https://scholar.google.com/citations?hl=en&user=pldcErEAAAAJ
   linkedin: https://www.linkedin.com/in/caroline-gjelstrup-77487620b/
+- slug: rose-gallichan
+  name: Rose Gallichan
+  role: Undergraduate Researcher
+  start: null
+  end: null
+  image: /assets/img/people/placeholder.svg
+  orcid: null
+  affiliation: null
+  order: 9
+  website: null
+  personal: null
+  github: null
+  bluesky: null
+  substack: null
 # When someone leaves, move their entry here, e.g.
 # - slug: jane-doe
 #   name: Jane Doe

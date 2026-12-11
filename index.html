@@ -51,7 +51,7 @@ title: Ocean Dynamics @ St Andrews
     {% if a_cols < 2 %}{% assign a_cols = 2 %}{% endif %}
     <div class="people-container people-alumni" style="grid-template-columns: repeat({{ a_cols }}, minmax(100px, 1fr));">
       {% for a in site.data.members.alumni %}
-        {% capture aurl %}{% if a.website %}{{ a.website }}{% else %}#{% endif %}{% endcapture %}
+        {% capture aurl %}/people/{{ a.slug }}/{% endcapture %}
         {% include person_card.html image=a.image name=a.name url=aurl role=a.affiliation website=a.website %}
       {% endfor %}
     </div>
