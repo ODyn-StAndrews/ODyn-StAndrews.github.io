@@ -246,7 +246,8 @@ footer { text-align: center; padding: 24px; background: var(--bg-3); }
 .gallery-thumbs a { position: relative; display: block; border-radius: 6px; overflow: hidden; aspect-ratio: 1 / 1; }
 .gallery-thumbs img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 200ms ease; }
 @media (max-width: 900px) { .gallery-thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-.gallery-home { max-width: 780px; gap: 8px; }
+.gallery-home { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 600px) { .gallery-home { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .gallery-more { margin: 16px 0 0; }
 .gallery-more a, .gallery-page-intro a { color: #fff; text-decoration: underline; }
 /* Full gallery page */
