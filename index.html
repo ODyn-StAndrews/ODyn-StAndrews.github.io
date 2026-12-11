@@ -19,7 +19,7 @@ title: Ocean Dynamics @ St Andrews
     {% assign topics = site.research | sort: 'order' %}
     {% for topic in topics %}
       {% assign is_rev = forloop.index0 | modulo: 2 %}
-      {% include research_panel.html image=topic.image title=topic.title summary=topic.summary images=topic.images reverse=is_rev %}
+      {% include research_panel.html url=topic.url image=topic.image title=topic.title summary=topic.summary images=topic.images reverse=is_rev %}
     {% endfor %}
   </div>
   {% unless topics and topics.size > 0 %}
