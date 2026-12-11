@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T22:40:09Z",
-  "count": 15,
+  "generated_at": "2026-12-11T22:50:42Z",
+  "count": 24,
   "items": [
     {
       "title": "Isolated Northern Hemisphere Cooling in an Idealized Model Promotes Ocean Carbon Storage and Glacial-like Ocean Features",
@@ -23,7 +23,7 @@
         "graeme-macgilchrist",
         "maddie-shankle"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Diurnal sea surface temperature amplification enhances surface extremes during marine heatwaves",
@@ -48,7 +48,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Disequilibrium and Soft Tissue Pump Contributions to Glacial CO\n                    <sub>2</sub>\n                    Drawdown",
@@ -70,7 +70,7 @@
       "members": [
         "maddie-shankle"
       ],
-      "in_group": false
+      "show": false
     },
     {
       "title": "The GFDL‐CM4X Climate Model Hierarchy, Part II: Case Studies",
@@ -114,7 +114,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "The GFDL‐CM4X Climate Model Hierarchy, Part I: Model Description and Thermal Properties",
@@ -158,7 +158,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "The East Greenland Polar Front as a Mediator of Climate‐Ocean‐Ecosystem Variability Along Southeast Greenland",
@@ -181,7 +181,7 @@
       "members": [
         "caroline-gjelstrup"
       ],
-      "in_group": false
+      "show": false
     },
     {
       "title": "Southern Ocean CO2 outgassing and nutrient load reduced by a well-ventilated glacial North Pacific",
@@ -205,7 +205,7 @@
         "graeme-macgilchrist",
         "maddie-shankle"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Quantifying hydrothermal ammonium mobilization from sediment and implications for the marine biosphere: a case study from the Guaymas Basin, Gulf of California",
@@ -226,7 +226,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Long Term Predictability of Southern Ocean Surface Nutrients Using Explainable Neural Networks",
@@ -247,7 +247,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Water Mass Transformation Budgets in Finite‐Volume Generalized Vertical Coordinate Ocean Models",
@@ -272,7 +272,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Steric Sea Level Rise and Relationships with Model Drift and Water Mass Representation in GFDL CM4 and ESM4",
@@ -294,7 +294,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Future Priorities for Observing the Dynamics of the Southern Ocean",
@@ -321,7 +321,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Residence time distributions in unstable channel flow",
@@ -340,7 +340,7 @@
       "members": [
         "nelson-poumaere"
       ],
-      "in_group": false
+      "show": false
     },
     {
       "title": "Connectivity between Siberian river runoff and the lower limb of the Atlantic Meridional Overturning Circulation",
@@ -361,7 +361,7 @@
       "members": [
         "caroline-gjelstrup"
       ],
-      "in_group": false
+      "show": false
     },
     {
       "title": "A switch in thermal and haline contributions to stratification in the Greenland Sea during the last four decades",
@@ -379,7 +379,7 @@
       "members": [
         "caroline-gjelstrup"
       ],
-      "in_group": false
+      "show": false
     },
     {
       "title": "A Simple, Low‐Blank Batch Purification Method for High‐Precision Boron Isotope Analysis",
@@ -405,7 +405,7 @@
       "members": [
         "maddie-shankle"
       ],
-      "in_group": false
+      "show": false
     },
     {
       "title": "Spatial and Temporal Patterns of Southern Ocean Ventilation",
@@ -425,7 +425,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Ross Gyre variability modulates oceanic heat supply toward the West Antarctic continental shelf",
@@ -451,7 +451,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Enhanced subglacial discharge from Antarctica during meltwater pulse 1A",
@@ -477,7 +477,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Potential Predictability of the Spring Bloom in the Southern Ocean Sea Ice Zone",
@@ -500,7 +500,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Freshwater Displacement Effect on the Weddell Gyre Carbon Budget",
@@ -520,7 +520,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": true
+      "show": true
     },
     {
       "title": "Revisiting Interior Water Mass Responses to Surface Forcing Changes and the Subsequent Effects on Overturning in the Southern Ocean",
@@ -542,7 +542,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": false
+      "show": true
     },
     {
       "title": "Vertical redistribution of principle water masses on the Northeast Greenland Shelf",
@@ -567,7 +567,7 @@
       "members": [
         "caroline-gjelstrup"
       ],
-      "in_group": false
+      "show": false
     },
     {
       "title": "A regime shift in the Southeast Greenland marine ecosystem",
@@ -593,7 +593,7 @@
       "members": [
         "caroline-gjelstrup"
       ],
-      "in_group": false
+      "show": false
     },
     {
       "title": "Separating Annual, Interannual and Regional Change in Sea Surface Temperature in the Northeastern Atlantic and Nordic Seas",
@@ -613,7 +613,7 @@
       "members": [
         "caroline-gjelstrup"
       ],
-      "in_group": false
+      "show": false
     },
     {
       "title": "Residence time distributions for in-line chaotic mixers",
@@ -632,7 +632,7 @@
       "members": [
         "nelson-poumaere"
       ],
-      "in_group": false
+      "show": false
     },
     {
       "title": "Importance of the Antarctic Slope Current in the Southern Ocean Response to Ice Sheet Melt and Wind Stress Change",
@@ -657,7 +657,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": false
+      "show": true
     },
     {
       "title": "Pliocene decoupling of equatorial Pacific temperature and pH gradients",
@@ -683,7 +683,7 @@
       "members": [
         "maddie-shankle"
       ],
-      "in_group": false
+      "show": false
     },
     {
       "title": "Demons in the North Atlantic: Variability of Deep Ocean Ventilation",
@@ -703,7 +703,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": false
+      "show": true
     },
     {
       "title": "Locations and Mechanisms of Ocean Ventilation in the High-Latitude North Atlantic in an Eddy-Permitting Ocean Model",
@@ -726,7 +726,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": false
+      "show": true
     },
     {
       "title": "Reframing the carbon cycle of the subpolar Southern Ocean",
@@ -751,7 +751,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": false
+      "show": true
     },
     {
       "title": "Characterizing the chaotic nature of ocean ventilation",
@@ -772,7 +772,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": false
+      "show": true
     },
     {
       "title": "High-latitude ocean ventilation and its role in Earth's climate transitions",
@@ -794,7 +794,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": false
+      "show": true
     },
     {
       "title": "Effect of enhanced\n                    <i>p</i>\n                    CO\n                    <sub>2</sub>\n                    levels on the production of dissolved organic carbon and transparent exopolymer particles in short-term bioassay experiments",
@@ -817,7 +817,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": false
+      "show": true
     },
     {
       "title": "The Arctic Ocean carbon sink",
@@ -839,7 +839,7 @@
       "members": [
         "graeme-macgilchrist"
       ],
-      "in_group": false
+      "show": true
     }
   ],
   "skipped_dois": [

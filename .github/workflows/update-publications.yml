@@ -6,7 +6,7 @@ on:
     branches: [main]
     paths:
       - '_data/members.yml'
-      - '_data/publication_rules.yml'
+      - '_config.yml'
       - 'scripts/update_publications.py'
   schedule:
     - cron: '17 3 * * 1'  # Every Monday 03:17 UTC

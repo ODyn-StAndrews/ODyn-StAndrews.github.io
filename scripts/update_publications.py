@@ -5,11 +5,11 @@ For every member (current or alumni) with an `orcid` in _data/members.yml,
 list the DOIs on their public ORCID record, then resolve each DOI's metadata
 via Crossref.
 
-Every journal article is stored with its publication date and the members
-who wrote it (`members`: listed on their ORCID, or matched by name in the
-author list, using `aliases` from members.yml for name variants). `in_group` marks the papers produced during
-members' time in the group (rules in _data/publication_rules.yml); the site
-only shows those. Keeping the others avoids looking them up again.
+Every journal article is stored with the members who wrote it (`members`:
+listed on their ORCID, or matched by name in the author list, using
+`aliases` from members.yml for name variants). `show` marks the papers that
+include the member named by `publications_author` in _config.yml; the site
+only lists those. Keeping the others avoids looking them up again.
 
 Robustness rules (so the site never shows a random subset of papers):
   * Metadata already in publications.json is reused; Crossref is only queried
@@ -35,7 +35,7 @@ import yaml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MEMBERS_FILE = os.path.join(ROOT, '_data', 'members.yml')
 OUTPUT_FILE = os.path.join(ROOT, '_data', 'publications.json')
-RULES_FILE = os.path.join(ROOT, '_data', 'publication_rules.yml')
+CONFIG_FILE = os.path.join(ROOT, '_config.yml')
 
 CR_API = 'https://api.crossref.org/works/{doi}'
 ORCID_WORKS = 'https://pub.orcid.org/v3.0/{orcid}/works'
@@ -81,26 +81,6 @@ def format_date(year, month=None, day=None):
     return f'{y:04d}-{m:02d}-{d:02d}'
 
 
-def to_month(value):
-    """Parse a YYYY-MM (or YYYY-MM-DD / date) value to a month index."""
-    if value is None or value == '':
-        return None
-    s = str(value)
-    y, m = int(s[:4]), int(s[5:7]) if len(s) >= 7 else 1
-    return y * 12 + (m - 1)
-
-
-def membership_windows(people, lag):
-    """{slug: (first_month, last_month or None)} with the publication lag applied."""
-    windows = {}
-    for p in people:
-        start = to_month(p.get('start'))
-        if start is None:
-            continue
-        end = to_month(p.get('end'))
-        windows[p['slug']] = (start + lag, end + lag if end is not None else None)
-    return windows
-
 
 def name_key(name):
     """'Graeme A. MacGilchrist' -> ('macgilchrist', 'g'); accents and case ignored."""
@@ -122,21 +102,6 @@ def author_matches(pub, people):
                 found.add(p['slug'])
     return found
 
-
-def in_group(pub, windows, include, exclude):
-    doi = (pub.get('doi') or '').lower()
-    if doi in include:
-        return True
-    if doi in exclude:
-        return False
-    when = to_month(pub.get('date'))
-    if when is None:
-        return False
-    for slug in pub.get('members', []):
-        w = windows.get(slug)
-        if w and w[0] <= when and (w[1] is None or when <= w[1]):
-            return True
-    return False
 
 
 def extract_pub_from_crossref(item):
@@ -213,22 +178,12 @@ def load_previous():
 def main():
     with open(MEMBERS_FILE) as f:
         members = yaml.safe_load(f) or {}
-    try:
-        with open(RULES_FILE) as f:
-            rules = yaml.safe_load(f) or {}
-    except OSError:
-        rules = {}
-    lag = int(rules.get('publication_lag_months') or 0)
-    include = {(r.get('doi') or '').lower() for r in rules.get('include') or []}
-    exclude = {(r.get('doi') or '').lower() for r in rules.get('exclude') or []}
-
+    with open(CONFIG_FILE) as f:
+        lead = (yaml.safe_load(f) or {}).get('publications_author')
     everyone = (members.get('current') or []) + (members.get('alumni') or [])
     people = [m for m in everyone if m.get('orcid')]
-    for p in people:
-        if not p.get('start'):
-            print(f"NOTE: {p.get('name')} has no start date, so none of their papers "
-                  f"count unless a co-author's dates cover them.", file=sys.stderr)
-    windows = membership_windows(everyone, lag)
+    if not any(m.get('slug') == lead for m in everyone):
+        sys.exit(f'ERROR: publications_author {lead!r} in _config.yml is not a slug in members.yml')
 
     previous = load_previous()
     prev_items = previous.get('items', [])
@@ -292,12 +247,13 @@ def main():
     for p in pubs:
         listed = listed_by.get((p.get('doi') or '').lower(), set())
         p['members'] = sorted(set(listed) | author_matches(p, everyone))
-        p['in_group'] = in_group(p, windows, include, exclude)
+        p['show'] = lead in p['members']
+        p.pop('in_group', None)
     pubs.sort(key=lambda x: (x.get('date') or '', x.get('title') or ''), reverse=True)
 
-    n_group = sum(p['in_group'] for p in pubs)
+    n_group = sum(p['show'] for p in pubs)
     print(f'{len(dois)} DOIs from ORCID; {queried} Crossref lookups; '
-          f'{len(pubs)} journal articles, {n_group} from time in the group.')
+          f'{len(pubs)} journal articles, {n_group} including {lead}.')
 
     skipped = sorted(skipped)
     if pubs == prev_items and skipped == prev_skipped:
@@ -313,7 +269,7 @@ def main():
     with open(OUTPUT_FILE, 'w') as f:
         json.dump(out, f, indent=2, ensure_ascii=False)
         f.write('\n')
-    print(f'Wrote {len(pubs)} publications ({n_group} in group) to {OUTPUT_FILE}')
+    print(f'Wrote {len(pubs)} publications ({n_group} listed) to {OUTPUT_FILE}')
 
 
 if __name__ == '__main__':

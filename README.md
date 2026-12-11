@@ -57,9 +57,9 @@ Publications data and author highlighting
 - Source: Publications are fetched via ORCID (preferred) and resolved with Crossref.
 - Filtering: Only peer‑reviewed journal articles are kept (`type == journal-article`).
 - Who is included: current members and alumni with an `orcid` in `_data/members.yml`. A paper is attributed to a member if it is on their ORCID record or their name (or an `alias`) is in the author list.
-- Group papers only: each member has `start` / `end` dates (YYYY-MM). A paper is shown only if it was published during a member's time in the group, shifted by `publication_lag_months` (see `_data/publication_rules.yml`, which also has per-DOI `include` / `exclude` overrides). Other papers stay in `publications.json` with `in_group: false` but are not shown.
-- Research themes: list DOIs under `papers:` in a `_research/*.md` file; the "Selected papers" list is built from the publications data and only shows group papers.
-- Editing `members.yml` or `publication_rules.yml` on GitHub re-runs the updater automatically.
+- Which papers are shown: every journal article with `publications_author` (set in `_config.yml`) as an author, from any year. Other members' papers stay in `publications.json` with `show: false` but are not listed.
+- Research themes: list DOIs under `papers:` in a `_research/*.md` file; the "Selected papers" list is built from the publications data and only shows papers that are listed on the site.
+- Editing `members.yml` or `_config.yml` on GitHub re-runs the updater automatically.
 - Highlighting: On the homepage, authors that match an Ocean Dynamics member are bolded.
   - Matching uses case‑insensitive normalization that removes spaces, periods, commas, and hyphens.
   - It also matches on first‑initial + last name (e.g., `gmacgilchrist`, `macgilchristg`).

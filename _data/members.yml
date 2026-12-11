@@ -3,8 +3,6 @@
 # start / end: when the person was part of the group, as YYYY-MM.
 #   Leave `end: null` while they are here. When someone leaves, set `end`
 #   and move their entry to `alumni` below (keep their orcid, start and end).
-#   These dates decide which of their papers appear on the site; see
-#   _data/publication_rules.yml.
 #
 current:
 - slug: graeme-macgilchrist

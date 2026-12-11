@@ -4,6 +4,10 @@ url: https://ODyn-StAndrews.github.io
 markdown: kramdown
 theme: null
 
+# Publications: the site lists every journal article that includes this
+# member (a slug from _data/members.yml) as an author.
+publications_author: graeme-macgilchrist
+
 collections:
   people:
     output: true
