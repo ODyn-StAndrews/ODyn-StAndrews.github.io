@@ -116,29 +116,10 @@ current:
   github: null
   bluesky: null
   substack: null
-alumni:
-- slug: sample-alumnus
-  name: Alex Example
-  affiliation: University of Somewhere
-  website: https://example.org/
-  image: /assets/img/people/alex-example.svg
-- slug: jamie-taylor
-  name: Jamie Taylor
-  affiliation: Ocean Institute
-  website: null
-  image: /assets/img/people/placeholder.svg
-- slug: priya-kumar
-  name: Priya Kumar
-  affiliation: Climate Lab
-  website: null
-  image: /assets/img/people/placeholder.svg
-- slug: luca-rossi
-  name: Luca Rossi
-  affiliation: Marine Research Centre
-  website: null
-  image: /assets/img/people/placeholder.svg
-- slug: mei-chen
-  name: Mei Chen
-  affiliation: Polar Studies Group
-  website: null
-  image: /assets/img/people/placeholder.svg
+alumni: []
+# When someone leaves, move their entry here, e.g.
+# - slug: jane-doe
+#   name: Jane Doe
+#   affiliation: Now at University of X
+#   website: https://example.org/
+#   image: /assets/img/people/jane-doe.jpeg

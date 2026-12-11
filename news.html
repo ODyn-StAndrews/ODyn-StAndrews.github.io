@@ -1,0 +1,22 @@
+---
+layout: default
+title: News | Ocean Dynamics @ St Andrews
+permalink: /news/
+---
+<section id="news">
+  <h2>News</h2>
+  {% assign all_news = site.news | sort: 'date' | reverse %}
+  {% if all_news.size > 0 %}
+    <ul class="news-list">
+      {% for n in all_news %}
+        <li>
+          <span class="news-emoji">{{ n.emoji | default: '📰' }}</span>
+          <a href="{{ n.url }}">{{ n.title }}</a>
+          <small>{{ n.date | date: "%b %d, %Y" }}</small>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No news yet.</p>
+  {% endif %}
+</section>

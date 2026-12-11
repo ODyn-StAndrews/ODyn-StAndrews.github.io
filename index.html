@@ -5,7 +5,6 @@ title: Ocean Dynamics @ St Andrews
 
 <section id="about">
   <h2>About Us</h2>
-  <p class="notice">This site is under active construction — content and visuals may change.</p>
   <div class="about-content">
     <div class="about-text">
       <p>The Ocean Dynamics group at the <a href="https://www.st-andrews.ac.uk/" target="_blank" rel="noopener">University of St Andrews</a> studies the ocean from the beautiful coastal town of St Andrews, in Scotland. We're based in the <a href="https://www.st-andrews.ac.uk/earth-sciences/" target="_blank" rel="noopener">School of Earth and Environmental Sciences</a> and participate as part of <a href="https://www.st-andrews.ac.uk/earth-sciences/research/centres/coast/" target="_blank" rel="noopener">COASt</a> (Climate, Oceans, and Atmosphere @ St Andrews). You can find lots of technical info about our group on <a href="https://odyn-standrews.github.io/wiki/" target="_blank" rel="noopener">our wiki page</a>, or scroll on to learn more about our research, team members, and recent news!</p>
@@ -61,29 +60,25 @@ title: Ocean Dynamics @ St Andrews
 
 <section id="news">
   <h2>News</h2>
-  <div class="news-layout">
+  {% assign all_news = site.news | sort: 'date' | reverse %}
+  <div class="news-layout"{% if all_news.size == 0 %} style="grid-template-columns: 1fr;"{% endif %}>
+  {% if all_news.size > 0 %}
   <div class="news-col">
   <ul class="news-list">
-    {% assign items = site.collections.news.docs %}
-    {% if items == nil %}{% assign items = site.news %}{% endif %}
-    {% if items %}{% assign items = items | sort: 'date' | reverse | slice: 0, 5 %}{% endif %}
-    {% if items and items.size > 0 %}
-      {% for n in items %}
-        <li>
-          <span class="news-emoji">{{ n.emoji | default: '📰' }}</span>
-          <a href="{{ n.url }}">{{ n.title }}</a>
-          <small>{{ n.date | date: "%b %d, %Y" }}</small>
-        </li>
-      {% endfor %}
-    {% else %}
-      <li><span class="news-emoji">📰</span> No news yet.</li>
-    {% endif %}
+    {% assign items = all_news | slice: 0, 5 %}
+    {% for n in items %}
+      <li>
+        <span class="news-emoji">{{ n.emoji | default: '📰' }}</span>
+        <a href="{{ n.url }}">{{ n.title }}</a>
+        <small>{{ n.date | date: "%b %d, %Y" }}</small>
+      </li>
+    {% endfor %}
   </ul>
-  <p><a href="/index.html#news">Read all news →</a></p>
-  {% unless items and items.size > 0 %}
-    <p>No news yet.</p>
-  {% endunless %}
+  {% if all_news.size > 5 %}
+    <p><a href="/news/">Read all news →</a></p>
+  {% endif %}
   </div>
+  {% endif %}
   <aside class="gallery-col">
     <h3 class="gallery-title">Gallery</h3>
     {% assign g = site.data.gallery.items | sort: 'date' | reverse | slice: 0, 6 %}
