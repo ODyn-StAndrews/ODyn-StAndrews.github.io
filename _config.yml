@@ -39,3 +39,11 @@ defaults:
       type: join
     values:
       layout: page
+
+# Repository files that should not be published as part of the site
+exclude:
+  - README.md
+  - scripts/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
