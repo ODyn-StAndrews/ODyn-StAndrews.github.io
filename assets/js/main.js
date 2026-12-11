@@ -169,6 +169,17 @@ document.addEventListener("DOMContentLoaded", function() {
     window.addEventListener('resize', () => { if (window.innerWidth > 640) toggleMenu(false); });
   }
 
+  // Homepage gallery: show a random selection of photos on each visit
+  document.querySelectorAll('.gallery-thumbs[data-show]').forEach(function(grid) {
+    const items = Array.from(grid.querySelectorAll('.gallery-item'));
+    const n = parseInt(grid.getAttribute('data-show'), 10) || 6;
+    for (let i = items.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [items[i], items[j]] = [items[j], items[i]];
+    }
+    items.forEach(function(item, i) { item.hidden = i >= n; });
+  });
+
   // Simple lightbox for research galleries
   const lb = document.createElement('div');
   lb.className = 'lightbox';

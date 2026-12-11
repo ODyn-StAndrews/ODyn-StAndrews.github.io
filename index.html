@@ -58,12 +58,10 @@ title: Ocean Dynamics @ St Andrews
   {% endif %}
 </section>
 
+{% assign all_news = site.news | sort: 'date' | reverse %}
+{% if all_news.size > 0 %}
 <section id="news">
   <h2>News</h2>
-  {% assign all_news = site.news | sort: 'date' | reverse %}
-  <div class="news-layout"{% if all_news.size == 0 %} style="grid-template-columns: 1fr;"{% endif %}>
-  {% if all_news.size > 0 %}
-  <div class="news-col">
   <ul class="news-list">
     {% assign items = all_news | slice: 0, 5 %}
     {% for n in items %}
@@ -77,22 +75,27 @@ title: Ocean Dynamics @ St Andrews
   {% if all_news.size > 5 %}
     <p><a href="/news/">Read all news →</a></p>
   {% endif %}
+</section>
+{% endif %}
+
+{% assign photos = site.data.gallery.items | sample: site.data.gallery.items.size %}
+{% if photos.size > 0 %}
+<section id="gallery">
+  <h2>Gallery</h2>
+  {% comment %}
+    All photos are in the page; six are shown at random on each visit
+    (assets/js/main.js). Hidden photos are not downloaded.
+  {% endcomment %}
+  <div class="gallery-thumbs" data-show="6">
+    {% for img in photos %}
+      <a href="{{ img.file }}" class="gallery-item" data-caption="{{ img.caption | escape }}"{% if img.caption != "" %} title="{{ img.caption | escape }}"{% endif %}{% if forloop.index > 6 %} hidden{% endif %}>
+        <img src="{{ img.file }}" alt="{{ img.caption | default: 'Group photo' | escape }}" loading="lazy">
+        {% if img.caption != "" %}<span class="thumb-caption">{{ img.caption }}</span>{% endif %}
+      </a>
+    {% endfor %}
   </div>
-  {% endif %}
-  <aside class="gallery-col">
-    <h3 class="gallery-title">Gallery</h3>
-    {% assign g = site.data.gallery.items | sort: 'date' | reverse | slice: 0, 6 %}
-    <div class="gallery-thumbs">
-      {% for img in g %}
-        <a href="{{ img.file }}" class="gallery-item" data-caption="{{ img.caption | escape }}" title="{{ img.caption }}">
-          <img src="{{ img.file }}" alt="{{ img.caption }}" loading="lazy">
-          <span class="thumb-caption">{{ img.caption }}</span>
-        </a>
-      {% endfor %}
-    </div>
-  </aside>
-  </div>
-  </section>
+</section>
+{% endif %}
 
 <section id="publications">
   <h2>Publications</h2>
