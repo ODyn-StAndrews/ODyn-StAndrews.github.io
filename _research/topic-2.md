@@ -1,6 +1,6 @@
 ---
 title: Ocean predictability and change
-summary: How far ahead the ocean can be predicted, and how its heat, sea level and surface extremes are changing, studied with climate models, observations and machine learning.
+summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.
 image: /assets/img/research/placeholder2.svg
 order: 2
 papers:
@@ -13,8 +13,6 @@ papers:
   - 10.1038/s43247-026-03841-0
 ---
 
-Parts of the ocean carry a memory of past conditions for years, which can make them predictable well in advance. We use large ensembles of climate model simulations to ask how far ahead key properties can be predicted. For example, the spring phytoplankton bloom in the Southern Ocean sea-ice zone may be predictable 7–10 years ahead, because it is controlled by sea ice and light. We have also used explainable neural networks to forecast Southern Ocean surface nutrients several years ahead, and to identify which physical processes give those forecasts their skill.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur id arcu non justo faucibus pulvinar. Aenean ut ipsum ut sapien euismod aliquet. Integer a feugiat felis. Maecenas nec tortor sem. Mauris vitae finibus augue, at congue nibh. Nulla facilisi.
 
-Predicting change also depends on good tools. We contribute to developing and evaluating the GFDL CM4X family of climate models. We study how ocean heat uptake and model drift shape projections of sea level rise. And we help develop water mass transformation methods, with accompanying open-source Python software, that close the budgets of heat, salt and mixing in ocean models.
-
-Change and extremes also show up at the ocean surface. During marine heatwaves, the daily warming cycle in the top few metres is amplified, pushing peak temperatures well above standard estimates and adding thermal stress that current monitoring misses.
+Pellentesque tristique lacus ut neque condimentum, sit amet mattis magna faucibus. Sed pharetra mollis arcu, in finibus massa suscipit a. Integer at libero eu est euismod consequat. Suspendisse potenti. Curabitur vitae hendrerit nunc.
