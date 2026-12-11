@@ -1,0 +1,4 @@
+<a href="{{ include.img.file }}" class="gallery-item" data-caption="{{ include.img.caption | escape }}"{% if include.img.caption != "" %} title="{{ include.img.caption | escape }}"{% endif %}>
+  <img src="{{ include.img.file }}" alt="{{ include.img.caption | default: 'Group photo' | escape }}" loading="lazy">
+  {% if include.img.caption != "" %}<span class="thumb-caption">{{ include.img.caption }}</span>{% endif %}
+</a>

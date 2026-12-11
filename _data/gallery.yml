@@ -1,3 +1,7 @@
+# Homepage gallery. Put photos in assets/gallery/ and add an entry here.
+# The homepage shows six at random on each visit; /gallery/ shows them all (newest first).
+# caption: shown on hover and when the photo is opened (can be left blank).
+# Keep photos to about 1600 px on the long side so the page loads quickly.
 items:
   - file: /assets/gallery/64446D78-F37C-4C34-9B2C-A8554827295E_1_102_o.jpeg
     caption: Nelson presenting (his cheese offering) at the EGU General Assembly 2025
@@ -11,3 +15,27 @@ items:
   - file: /assets/gallery/DB86EFC5-8A74-4D1E-86E0-0A1635038B1B_1_105_c.jpeg
     caption: COASt on a swim day
     date: 2025-02-16
+  - file: /assets/gallery/IMG_3743.jpg
+    caption: ""
+    date: 2025-10-04
+  - file: /assets/gallery/IMG_3744.jpg
+    caption: ""
+    date: 2025-10-04
+  - file: /assets/gallery/IMG_3749.jpg
+    caption: ""
+    date: 2025-10-04
+  - file: /assets/gallery/IMG_4132.jpg
+    caption: ""
+    date: 2026-04-14
+  - file: /assets/gallery/IMG_4135.jpg
+    caption: ""
+    date: 2026-04-14
+  - file: /assets/gallery/IMG_4320.jpg
+    caption: ""
+    date: 2026-08-27
+  - file: /assets/gallery/IMG_4342.jpg
+    caption: ""
+    date: 2026-09-11
+  - file: /assets/gallery/IMG_0174.jpg
+    caption: ""
+    date: 2026-12-10

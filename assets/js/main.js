@@ -169,6 +169,40 @@ document.addEventListener("DOMContentLoaded", function() {
     window.addEventListener('resize', () => { if (window.innerWidth > 640) toggleMenu(false); });
   }
 
+  // Homepage gallery: swap in a new random selection of photos on each visit
+  const galleryData = document.getElementById('gallery-data');
+  const galleryGrid = document.querySelector('.gallery-home[data-show]');
+  if (galleryData && galleryGrid) {
+    try {
+      const photos = JSON.parse(galleryData.textContent);
+      const n = parseInt(galleryGrid.getAttribute('data-show'), 10) || 6;
+      for (let i = photos.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [photos[i], photos[j]] = [photos[j], photos[i]];
+      }
+      galleryGrid.replaceChildren(...photos.slice(0, n).map(function(p) {
+        const caption = p.caption || '';
+        const a = document.createElement('a');
+        a.href = p.file;
+        a.className = 'gallery-item';
+        a.setAttribute('data-caption', caption);
+        if (caption) a.title = caption;
+        const img = document.createElement('img');
+        img.src = p.file;
+        img.alt = caption || 'Group photo';
+        img.loading = 'lazy';
+        a.appendChild(img);
+        if (caption) {
+          const span = document.createElement('span');
+          span.className = 'thumb-caption';
+          span.textContent = caption;
+          a.appendChild(span);
+        }
+        return a;
+      }));
+    } catch (e) { /* keep the photos built into the page */ }
+  }
+
   // Simple lightbox for research galleries
   const lb = document.createElement('div');
   lb.className = 'lightbox';

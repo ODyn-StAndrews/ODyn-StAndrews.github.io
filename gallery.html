@@ -1,0 +1,20 @@
+---
+layout: default
+title: Gallery | Ocean Dynamics @ St Andrews
+permalink: /gallery/
+---
+<section id="gallery-page">
+  <h2>Gallery</h2>
+  <p class="gallery-page-intro"><a href="/#gallery">← Back to home</a></p>
+  {% assign photos = site.data.gallery.items | sort: 'date' | reverse %}
+  <div class="gallery-grid">
+    {% for img in photos %}
+      <figure>
+        <a href="{{ img.file }}" class="gallery-item" data-caption="{{ img.caption | escape }}">
+          <img src="{{ img.file }}" alt="{{ img.caption | default: 'Group photo' | escape }}" loading="lazy">
+        </a>
+        {% if img.caption != "" %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
+      </figure>
+    {% endfor %}
+  </div>
+</section>
