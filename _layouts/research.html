@@ -9,5 +9,24 @@ layout: default
   <div class="content">
     {{ content }}
   </div>
+  {% comment %}
+    Selected papers: list DOIs under `papers:` in the theme's front matter.
+    Only papers marked in_group in _data/publications.json are shown.
+  {% endcomment %}
+  {% if page.papers %}
+    {% capture paper_items %}
+      {% for doi in page.papers %}
+        {% assign d = doi | downcase %}
+        {% assign p = site.data.publications.items | where: "doi", d | where: "in_group", true | first %}
+        {% if p %}
+          {% assign first = p.authors_list | first | split: " " | last %}
+          <li>{{ first }}{% if p.authors_list.size > 2 %} et al.{% elsif p.authors_list.size == 2 %} and {{ p.authors_list | last | split: " " | last }}{% endif %} ({{ p.year }}). <a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title | strip_newlines }}</a>. <em>{{ p.venue }}</em>.</li>
+        {% endif %}
+      {% endfor %}
+    {% endcapture %}
+    {% if paper_items contains "<li>" %}
+      <h3>Selected papers</h3>
+      <ul>{{ paper_items }}</ul>
+    {% endif %}
+  {% endif %}
 </section>
-

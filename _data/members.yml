@@ -1,7 +1,17 @@
+# Group members.
+#
+# start / end: when the person was part of the group, as YYYY-MM.
+#   Leave `end: null` while they are here. When someone leaves, set `end`
+#   and move their entry to `alumni` below (keep their orcid, start and end).
+#   These dates decide which of their papers appear on the site; see
+#   _data/publication_rules.yml.
+#
 current:
 - slug: graeme-macgilchrist
   name: Graeme MacGilchrist
   role: Group Lead
+  start: 2022-09
+  end: null
   image: /assets/img/people/graeme-macgilchrist.png
   orcid: 0000-0003-1409-8937
   affiliation: University of St Andrews
@@ -13,23 +23,11 @@ current:
   substack: gmacgilchrist
   scholar: https://scholar.google.com/citations?user=wdHpW64AAAAJ&hl=en
   linkedin: https://www.linkedin.com/in/graeme-macgilchrist-a139a72a0/
-- slug: caroline-gjelstrup
-  name: Caroline Gjelstrup
-  role: Postdoctoral Research Associate
-  image: /assets/img/people/caroline-gjelstrup.png
-  orcid: 0000-0002-1590-2192
-  affiliation: University of St Andrews
-  order: 2
-  website: https://research-portal.st-andrews.ac.uk/en/persons/caroline-gjelstrup
-  personal: null
-  github: null
-  substack: null
-  bluesky: cgjelstrup
-  scholar: https://scholar.google.com/citations?hl=en&user=pldcErEAAAAJ
-  linkedin: https://www.linkedin.com/in/caroline-gjelstrup-77487620b/
 - slug: nelson-poumaere
   name: Nelson Poumaëre
   role: Postdoctoral Research Associate
+  start: 2024-10
+  end: null
   image: /assets/img/people/nelson-poumaere.png
   orcid: 0000-0003-4370-9792
   affiliation: University of St Andrews
@@ -42,6 +40,8 @@ current:
 - slug: maddie-shankle
   name: Maddie Shankle
   role: Postdoctoral Research Associate
+  start: null   # TODO: YYYY-MM joined the group
+  end: null
   image: /assets/img/people/maddie-shankle.png
   orcid: 0000-0002-8052-9136
   affiliation: University of St Andrews
@@ -56,6 +56,8 @@ current:
 - slug: xintong-iris-liang
   name: Xintong Iris Liang
   role: Graduate Student
+  start: null   # TODO: YYYY-MM joined the group
+  end: null
   image: /assets/img/people/xintong-iris-liang.jpeg
   orcid: null
   affiliation: University of St Andrews
@@ -68,6 +70,8 @@ current:
 - slug: freya-gibbon
   name: Freya Gibbon
   role: Graduate Student
+  start: null   # TODO: YYYY-MM joined the group
+  end: null
   image: /assets/img/people/freya-gibbon.jpeg
   orcid: null
   affiliation: University of St Andrews
@@ -81,6 +85,8 @@ current:
 - slug: aoife-ni-bhuachalla
   name: Aoife Ní Bhuachalla
   role: Graduate Student
+  start: null   # TODO: YYYY-MM joined the group
+  end: null
   image: /assets/img/people/aoife-ni-bhuachalla.jpeg
   orcid: null
   affiliation: University of St Andrews
@@ -94,6 +100,8 @@ current:
 - slug: andrew-chingos
   name: Andrew Chingos
   role: Graduate Student
+  start: null   # TODO: YYYY-MM joined the group
+  end: null
   image: /assets/img/people/andrew-chingos.jpeg
   orcid: 0000-0002-0113-8963
   affiliation: University of St Andrews
@@ -107,6 +115,8 @@ current:
 - slug: rose-gallichan
   name: Rose Gallichan
   role: Undergraduate Researcher
+  start: null   # TODO: YYYY-MM joined the group
+  end: null
   image: /assets/img/people/placeholder.svg
   orcid: null
   affiliation: University of St Andrews
@@ -116,10 +126,29 @@ current:
   github: null
   bluesky: null
   substack: null
-alumni: []
+alumni:
+- slug: caroline-gjelstrup
+  name: Caroline Gjelstrup
+  role: Postdoctoral Research Associate
+  start: 2025-01
+  end: 2026-05
+  image: /assets/img/people/caroline-gjelstrup.png
+  orcid: 0000-0002-1590-2192
+  affiliation: University of St Andrews
+  order: 2
+  website: https://research-portal.st-andrews.ac.uk/en/persons/caroline-gjelstrup
+  personal: null
+  github: null
+  substack: null
+  bluesky: cgjelstrup
+  scholar: https://scholar.google.com/citations?hl=en&user=pldcErEAAAAJ
+  linkedin: https://www.linkedin.com/in/caroline-gjelstrup-77487620b/
 # When someone leaves, move their entry here, e.g.
 # - slug: jane-doe
 #   name: Jane Doe
+#   orcid: 0000-0000-0000-0000
+#   start: 2023-09
+#   end: 2026-08
 #   affiliation: Now at University of X
 #   website: https://example.org/
 #   image: /assets/img/people/jane-doe.jpeg

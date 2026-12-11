@@ -1,0 +1,24 @@
+# Which papers count as Ocean Dynamics group publications.
+#
+# A paper is listed on the site when a member (current or alumni, with an
+# ORCID in members.yml) has it on their ORCID record AND it was published
+# during their time in the group, shifted later by `publication_lag_months`
+# to allow for the time between doing the work and publishing it.
+#
+#   counts if:  start + lag  <=  publication date  <=  end + lag
+#
+# Members without a `start` date contribute no papers.
+#
+# Changing this file or members.yml re-runs the publications updater on
+# GitHub automatically.
+
+publication_lag_months: 12
+
+# Override the rule for individual papers (use the DOI, lower case).
+# A short note on each helps your future self.
+include:
+  # - doi: 10.1029/2023gl000000
+  #   note: Started before joining but substantially done in the group
+exclude:
+  # - doi: 10.1029/2025gl000000
+  #   note: PhD work published late

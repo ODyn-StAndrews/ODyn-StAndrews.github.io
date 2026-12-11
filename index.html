@@ -98,9 +98,10 @@ title: Ocean Dynamics @ St Andrews
   <h2>Publications</h2>
   <p>Here are some recent publications from members of the group:</p>
   {% assign data = site.data.publications %}
-  {% if data and data.items and data.items.size > 0 %}
+  {% assign group_pubs = data.items | where: "in_group", true %}
+  {% if group_pubs.size > 0 %}
     <ul class="pub-list">
-      {% assign recent = data.items | slice: 0, 10 %}
+      {% assign recent = group_pubs | slice: 0, 10 %}
       {% for p in recent %}
         {% include publication_item.html title=p.title authors=p.authors authors_list=p.authors_list venue=p.venue year=p.year doi=p.doi url=p.url %}
       {% endfor %}
