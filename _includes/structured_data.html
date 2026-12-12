@@ -1,0 +1,47 @@
+{% comment %}
+  schema.org description of the group for search engines (homepage only).
+  Built from _config.yml and _data/members.yml.
+{% endcomment %}
+{% assign lead = site.data.members.current | where: "slug", site.publications_author | first %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ResearchOrganization",
+  "name": {{ site.title | jsonify }},
+  "alternateName": "Ocean Dynamics group, University of St Andrews",
+  "url": {{ site.url | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "image": {{ "/assets/video/wash1-poster.jpg" | absolute_url | jsonify }},
+  "knowsAbout": ["Physical oceanography", "Ocean dynamics", "Southern Ocean", "Polar oceans", "Ocean ventilation", "Ocean carbon cycle", "Climate"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "St Andrews",
+    "addressRegion": "Scotland",
+    "addressCountry": "GB"
+  },
+  "parentOrganization": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of St Andrews",
+    "url": "https://www.st-andrews.ac.uk/",
+    "department": {
+      "@type": "Organization",
+      "name": "School of Earth and Environmental Sciences",
+      "url": "https://www.st-andrews.ac.uk/earth-sciences/"
+    }
+  }{% if lead %},
+  "founder": {
+    "@type": "Person",
+    "name": {{ lead.name | jsonify }},
+    "url": {{ lead.slug | prepend: "/people/" | append: "/" | absolute_url | jsonify }}
+  }{% endif %},
+  "member": [{% for m in site.data.members.current %}
+    {
+      "@type": "Person",
+      "name": {{ m.name | jsonify }},
+      "jobTitle": {{ m.role | jsonify }},
+      "url": {{ m.slug | prepend: "/people/" | append: "/" | absolute_url | jsonify }}{% capture same %}{% if m.orcid %}https://orcid.org/{{ m.orcid }}|{% endif %}{% if m.website %}{{ m.website }}|{% endif %}{% if m.personal %}{{ m.personal }}|{% endif %}{% if m.scholar contains 'http' %}{{ m.scholar }}|{% endif %}{% endcapture %}{% assign same = same | split: "|" %}{% if same.size > 0 %},
+      "sameAs": {{ same | jsonify }}{% endif %}
+    }{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>
