@@ -1,8 +1,19 @@
 title: Ocean Dynamics @ St Andrews
-description: We are a research group dedicated to advancing knowledge in ocean dynamics.
-url: https://ODyn-StAndrews.github.io
+tagline: Physical oceanography research in Scotland
+description: >-
+  The Ocean Dynamics group at the University of St Andrews, Scotland, UK.
+  Physical oceanography research on the Southern Ocean and polar oceans,
+  ocean ventilation, ocean carbon and climate.
+url: https://odyn-standrews.github.io
+lang: en_GB
 markdown: kramdown
 theme: null
+
+# Search engine and link-preview tags ({% seo %} in the layout) and
+# /sitemap.xml + /robots.txt. Both are supported by GitHub Pages.
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 # Publications: the site lists every journal article that includes this
 # member (a slug from _data/members.yml) as an author.
@@ -23,25 +34,38 @@ collections:
     permalink: /join/:name/
 
 defaults:
+  # Image used for link previews when a page has none of its own
+  - scope:
+      path: ""
+    values:
+      image: /assets/video/wash1-poster.jpg
   - scope:
       path: ""
       type: people
     values:
+      seo:
+        type: ProfilePage
       layout: person
   - scope:
       path: ""
       type: research
     values:
+      seo:
+        type: WebPage
       layout: research
   - scope:
       path: ""
       type: news
     values:
+      seo:
+        type: NewsArticle
       layout: news
   - scope:
       path: ""
       type: join
     values:
+      seo:
+        type: WebPage
       layout: page
 
 # Repository files that should not be published as part of the site
