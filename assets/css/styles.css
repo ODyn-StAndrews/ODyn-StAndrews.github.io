@@ -268,3 +268,6 @@ footer { text-align: center; padding: 24px; background: var(--bg-3); }
 .join-emoji { font-size: 1.6rem; margin-bottom: 6px; }
 .join-title { margin: 4px 0 8px 0; font-size: 1.25rem; color: var(--accent-1); }
 .join-body { color: var(--muted); line-height: 1.6; }
+
+/* Person page bio */
+.person-bio { max-width: 70ch; font-size: 1.05rem; line-height: 1.6; margin-top: 16px; }

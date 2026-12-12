@@ -70,5 +70,8 @@ layout: default
       </a>
     {% endif %}
   </p>
-  <!-- No bios displayed; see members.yml for details if needed. -->
+  {% assign bio = content | strip %}
+  {% if bio != "" %}
+    <div class="person-bio">{{ content }}</div>
+  {% endif %}
 </section>

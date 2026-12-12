@@ -1,6 +1,5 @@
 ---
 layout: person
+title: Nelson Poumaëre
 member_id: nelson-poumaere
 ---
-
-Bio coming soon.
